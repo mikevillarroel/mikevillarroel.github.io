@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>assets</key>
+			<array>
+				<dict>
+					<key>kind</key>
+					<string>software-package</string>
+					<key>url</key>
+					<string>https://drive.usercontent.google.com/download?id=13t5uBqsbo7CyPZdvE5ajr1BvznV0-R1X&amp;export=download&amp;confirm=t</string>
+				</dict>
+			</array>
+			<key>metadata</key>
+			<dict>
+				<key>bundle-identifier</key>
+				<string>com.mikevillarroel.buildbox</string>
+				<key>bundle-version</key>
+				<string>2.1.8</string>
+				<key>kind</key>
+				<string>software</string>
+				<key>title</key>
+				<string>BuildBox</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>
